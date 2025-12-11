@@ -1,0 +1,9 @@
+TODO
+dev_buffer
+__pycache__/
+debug__/
+cut_configurations/*
+sew_configurations/*
+general_validation.py
+*.legacy
+textures
