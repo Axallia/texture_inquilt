@@ -1,5 +1,5 @@
 ## What Axalla's Texture Inquilt is?
-Texture Inquilt is a fairly powerful tool, allowing the both slicing atlases into individual textures, and stitching other textures into single atlases, using cut and sew pattern configs, some primitive macros, and a console interface.
+Texture Inquilt is a ~~fairly powerful~~ *frekin jank* tool (the legacy version (AKA this one), I am working on a rewrite cus it hurts me to look at this current code and how it handles things), allowing the both slicing atlases into individual textures, and stitching other textures into single atlases, using cut and sew pattern configs, some primitive macros, and a console interface.
 You could combine all textures you want into a single atlas, modify them all at once, and then slice them all back.<br>
 _Also while it was initially designed with minecraft in mind, it really doesn't have anything minecraft-specific in it, so it's just a general texture stitching&slicing tool._
 
